@@ -4,7 +4,31 @@
   "title": "Conversion Tracking Report by Zernio",
   "description": "Free conversion tracking check for any site: ad pixels, server-side paths, consent, top fixes.",
   "websiteUrl": "https://is-bleeding.com/mcp",
-  "repository": { "url": "https://github.com/zernio-dev/is-bleeding-mcp", "source": "github" },
-  "version": "1.0.0",
-  "remotes": [{ "type": "streamable-http", "url": "https://is-bleeding.com/mcp" }]
+  "repository": {
+    "url": "https://github.com/zernio-dev/is-bleeding-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://is-bleeding.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "is-bleeding",
+      "version": "0.1.10",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
 }
