@@ -1,5 +1,7 @@
 # is-bleeding MCP server
 
+[![Conversion Tracking Report by Zernio MCP connector](https://glama.ai/mcp/connectors/com.is-bleeding/is-bleeding/badges/score.svg)](https://glama.ai/mcp/connectors/com.is-bleeding/is-bleeding)
+
 The free **Conversion Tracking Report** by [Zernio](https://zernio.com), as an MCP server. Ask your agent to check any website's ad conversion tracking: which ad networks' pixels fire (Meta, Google Ads / GA4, TikTok, LinkedIn, Pinterest, Snapchat, Reddit, X, Microsoft), whether each one has a server-side path (Conversions API, server-side GTM), the Consent check (whether pixels wait for the cookie banner and stop after Reject), a 0-100 score and the top fixes.
 
 No API key and no sign-up.
@@ -69,3 +71,7 @@ Terminal version: `npx is-bleeding glossier.com`.
 ## License
 
 MIT, Zernio Software SL.
+
+## On Glama
+
+The hosted server is listed as a [Glama connector](https://glama.ai/mcp/connectors/com.is-bleeding/is-bleeding). There you can browse its tools, check its quality score and try it in the [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
