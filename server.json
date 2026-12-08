@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.is-bleeding/is-bleeding",
+  "title": "Conversion Tracking Report by Zernio",
+  "description": "Free conversion tracking check for any site: ad pixels, server-side paths, consent, top fixes.",
+  "websiteUrl": "https://is-bleeding.com/mcp",
+  "repository": { "url": "https://github.com/zernio-dev/is-bleeding-mcp", "source": "github" },
+  "version": "1.0.0",
+  "remotes": [{ "type": "streamable-http", "url": "https://is-bleeding.com/mcp" }]
+}
